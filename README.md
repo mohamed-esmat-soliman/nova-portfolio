@@ -1,11 +1,25 @@
 # Portfolio site
 
-My personal portfolio: a single-page site built with plain **HTML, CSS and JavaScript**.
-No framework, no build step, no dependencies.
+> Learning build, written with help while studying front-end development. Not original production work.
+
+A single-page personal portfolio for Mohamed Ahmed Esmat, built with plain **HTML, CSS and
+JavaScript**. No framework, no build step, no dependencies. The page has a hero, an about section,
+project cards, a skills list and a contact form.
 
 **Live site:** https://mohamed-esmat-soliman.github.io/nova-portfolio/
 
-## What it does
+## How to run
+
+Clone or download the folder, then either open `index.html` directly, or serve it locally:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+There is nothing to install and no build step.
+
+## Features
 
 - Hero, about, projects, skills and contact sections on one page.
 - Project cards rendered from a small data array in `main.js`, so adding a project means adding one object.
@@ -13,15 +27,6 @@ No framework, no build step, no dependencies.
 - Mobile navigation that closes on Escape or on a link tap.
 - Sections fade in on scroll with `IntersectionObserver`, and the nav highlights the section you are reading.
 - Contact form validated in JavaScript; on submit it opens the visitor's mail app with the message prefilled.
-
-## How to run
-
-Open `index.html` directly, or serve the folder:
-
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
 
 ## Concepts it covers
 
@@ -46,4 +51,4 @@ main.js      project data, theme, nav, reveals, form validation
 ## Note on how this was made
 
 This is a **learning build**, written with help while studying front-end development. It is not
-original production work. The content about me is accurate; the code is here to be read.
+original production work. The content about Mohamed is accurate; the code is here to be read.
