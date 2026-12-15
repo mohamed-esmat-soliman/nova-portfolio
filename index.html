@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mohamed Ahmed Esmat — front-end student portfolio</title>
+  <meta name="description" content="Portfolio of Mohamed Ahmed Esmat, a Computer Science and Information student learning front-end development with HTML, CSS and JavaScript." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="#top">
+        <span class="logo__mark" aria-hidden="true">M</span>
+        <span class="logo__text">Mohamed Esmat</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle colour theme">&#9789;</button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <p class="hero__eyebrow"><span class="dot"></span> Open to internships</p>
+      <h1 class="hero__title">
+        Computer Science student
+        <span class="hero__accent">building for the web.</span>
+      </h1>
+      <p class="hero__lead">
+        I'm Mohamed, a third-year Computer Science and Information student at Zagazig University in Egypt.
+        I learn by building small, honest projects with HTML, CSS and JavaScript, and I'm looking for an
+        internship where I can grow into a front-end developer.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#work">See my projects</a>
+        <a class="btn btn--ghost" href="https://github.com/mohamed-esmat-soliman" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+      <ul class="hero__facts">
+        <li><strong>Zagazig University</strong><span>Faculty of Computers and Information</span></li>
+        <li><strong>3rd year</strong><span>Currently enrolled</span></li>
+        <li><strong>Egypt</strong><span>Available remotely</span></li>
+      </ul>
+    </section>
+
+    <section class="section wrap reveal" id="about">
+      <div class="section__head">
+        <p class="kicker">About</p>
+        <h2>How I work</h2>
+      </div>
+      <div class="about">
+        <div class="about__text">
+          <p>
+            I started with C++ and object-oriented programming, then moved into Python and data analysis.
+            This year I've been focusing on the front end: layout with CSS Grid and Flexbox, the DOM,
+            events, and keeping state in the browser.
+          </p>
+          <p>
+            The projects below are learning builds, made with guidance while studying. I keep the code
+            readable on purpose: no frameworks, no build step, nothing hidden. If you open a repo you can
+            read every line that makes it work.
+          </p>
+        </div>
+        <div class="about__panel">
+          <h3>What I'm learning now</h3>
+          <ul class="pill-list">
+            <li>Responsive layout</li>
+            <li>Accessible forms</li>
+            <li>DOM &amp; events</li>
+            <li>localStorage</li>
+            <li>Canvas basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" id="work">
+      <div class="section__head">
+        <p class="kicker">Projects</p>
+        <h2>Learning builds</h2>
+        <p class="section__lead">Small apps written from scratch. Each one is labelled honestly in its README.</p>
+      </div>
+      <div class="cards" id="project-grid"></div>
+    </section>
+
+    <section class="section wrap reveal" id="skills">
+      <div class="section__head">
+        <p class="kicker">Skills</p>
+        <h2>Tools I use</h2>
+      </div>
+      <div class="skills" id="skill-list"></div>
+    </section>
+
+    <section class="section wrap reveal" id="contact">
+      <div class="contact">
+        <div class="contact__text">
+          <p class="kicker">Contact</p>
+          <h2>Let's talk</h2>
+          <p>
+            The fastest way to reach me is email. I'm happy to share code, answer questions about the
+            projects, or talk about an internship.
+          </p>
+          <ul class="contact__links">
+            <li><span>Email</span><a href="mailto:esmat6701@gmail.com">esmat6701@gmail.com</a></li>
+            <li><span>GitHub</span><a href="https://github.com/mohamed-esmat-soliman" target="_blank" rel="noopener">mohamed-esmat-soliman</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohamed-esmat-aab771352/" target="_blank" rel="noopener">mohamed-esmat</a></li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate>
+          <label class="form-field">
+            <span>Your name</span>
+            <input type="text" name="name" id="name" autocomplete="name" required />
+          </label>
+          <label class="form-field">
+            <span>Email</span>
+            <input type="email" name="email" id="email" autocomplete="email" required />
+          </label>
+          <label class="form-field">
+            <span>Message</span>
+            <textarea name="message" id="message" rows="4" required></textarea>
+          </label>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button class="btn btn--primary" type="submit">Send message</button>
+          <p class="form-success" id="form-success" role="status" hidden>
+            Thanks. Your email app should open with the message ready to send.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>&copy; <span id="year">2026</span> Mohamed Ahmed Esmat Soliman.</p>
+      <p>Built by hand with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
