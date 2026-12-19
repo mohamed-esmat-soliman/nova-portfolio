@@ -9,6 +9,33 @@ const EMAIL = 'esmat6701@gmail.com';
 
 const PROJECTS = [
   {
+    name: 'Algo Lab',
+    badge: 'Algorithms',
+    description:
+      'Six sorting algorithms and four pathfinding algorithms recorded as primitive operations and replayed on a canvas. Step forward and back through a run, change the speed, and compare the measured comparison counts against the textbook complexity.',
+    tags: ['JavaScript', 'Canvas', 'Generators', 'Algorithms'],
+    repo: 'https://github.com/mohamed-esmat-soliman/algo-lab',
+    live: 'https://mohamed-esmat-soliman.github.io/algo-lab/'
+  },
+  {
+    name: 'Data Lens',
+    badge: 'Data',
+    description:
+      'Drop a CSV and get column types, missing values, duplicates, outliers, correlations and charts, all parsed and computed in the browser. It copes with currency strings, percent values, three date formats in one column and labels that differ only in capitalisation.',
+    tags: ['JavaScript', 'CSV parsing', 'Canvas', 'Statistics'],
+    repo: 'https://github.com/mohamed-esmat-soliman/data-lens',
+    live: 'https://mohamed-esmat-soliman.github.io/data-lens/'
+  },
+  {
+    name: 'Field Notes',
+    badge: 'PWA',
+    description:
+      'An installable, offline-first notebook: notes in IndexedDB, the app shell in a service-worker cache, an install prompt, an honest update flow and JSON export. It opens and edits with the network switched off.',
+    tags: ['PWA', 'Service worker', 'IndexedDB', 'Offline'],
+    repo: 'https://github.com/mohamed-esmat-soliman/field-notes',
+    live: 'https://mohamed-esmat-soliman.github.io/field-notes/'
+  },
+  {
     name: 'Pulse',
     badge: 'Front-end',
     description:
@@ -335,3 +362,4 @@ function init() {
 }
 
 document.addEventListener('DOMContentLoaded', init);
+
